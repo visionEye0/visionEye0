@@ -25,7 +25,7 @@ I'm a full-stack engineer with 4+ years in Python, Node.js and React. I worked a
 | **[aipublisher.org](https://aipublisher.org/)** | Journal publishing platform I built from scratch at Jardyan: custom editor, payments and admin dashboard |
 | **[Ashan AI](https://ashan.info)** | AI assistant that speaks 10+ Indian regional languages, by text or voice. React Native and Flask |
 | **[uWestJS](https://github.com/FOSSFORGE/uWestJS)** | Open-source NestJS adapter on raw C++ bindings. Contributor, [3 merged PRs](https://github.com/FOSSFORGE/uWestJS/pulls?q=is%3Apr+author%3AvisionEye0) including a CORS preflight fix |
-| **[Delulu-Dex](https://delulu-dex.vercel.app/)** | Decentralised exchange with constant-product pricing written from first principles. [Source](https://github.com/visionEye0/Delulu-Dex) |
+| **[Delulu-Dex](https://delulu-dex.vercel.app/)** | Decentralised crypto exchange with constant-product pricing written from first principles. [Source](https://github.com/visionEye0/Delulu-Dex) |
 
 ## What I work with
 
