@@ -9,7 +9,7 @@
   <a href="mailto:pranavsayshii@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
 </p>
 
-I'm a full-stack engineer with 4+ years in Python, Node.js and React. I worked as a penetration tester along the way, so I look for how something breaks before I ship it. Currently a Senior Software Engineer at ActionLabs.
+I'm a full-stack engineer with 4+ years in Python, Node.js and React. I worked as a penetration tester along the way, so I look for how something breaks before I ship it. Currently a Senior Software Engineer at ActionLabs..
 
 ## The career line
 
